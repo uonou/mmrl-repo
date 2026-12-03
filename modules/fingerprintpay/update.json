@@ -17,6 +17,14 @@
       "zipUrl": "https://misak10.github.io/mmrl-repo/modules/fingerprintpay/6.0.2-ci_63.zip",
       "changelog": "https://misak10.github.io/mmrl-repo/modules/fingerprintpay/6.0.2-ci_63.md",
       "size": 4597808
+    },
+    {
+      "timestamp": 1796228320.0,
+      "version": "v7.1.1",
+      "versionCode": 148,
+      "zipUrl": "https://misak10.github.io/mmrl-repo/modules/fingerprintpay/v7.1.1_148.zip",
+      "changelog": "https://misak10.github.io/mmrl-repo/modules/fingerprintpay/v7.1.1_148.md",
+      "size": 2345964
     }
   ]
 }

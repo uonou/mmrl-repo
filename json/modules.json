@@ -9,7 +9,7 @@
   "description": "\u2728 Misaki - Repo \u2728",
   "metadata": {
     "version": 1,
-    "timestamp": 1796223080.275082
+    "timestamp": 1796325465.007376
   },
   "modules": [
     {
@@ -1272,8 +1272,8 @@
     {
       "id": "fingerprintpay",
       "name": "Zygisk - \u6307\u7eb9\u652f\u4ed8",
-      "version": "v7.0.1",
-      "versionCode": 63,
+      "version": "v7.1.1",
+      "versionCode": 148,
       "author": "Jason Eric",
       "description": "\u8ba9\u5fae\u4fe1\u3001\u652f\u4ed8\u5b9d\u3001\u6dd8\u5b9d\u3001QQ\u3001\u4e91\u95ea\u4ed8\u652f\u6301\u6307\u7eb9\u652f\u4ed8 Fingerprint pay for WeChat, Alipay, Taobao, QQ and UnionPay.",
       "support": "https://github.com/eritpchy/FingerprintPay/issues",
@@ -1281,19 +1281,17 @@
       "readme": "https://raw.githubusercontent.com/eritpchy/FingerprintPay/main/README.md",
       "verified": false,
       "added": 0,
-      "timestamp": 1792634870.0,
-      "size": 4597808,
+      "timestamp": 1796228320.0,
+      "size": 2345964,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
-        "kernelsu.permission.WEBUI",
-        "mmrl.permission.APKS"
+        "kernelsu.permission.WEBUI"
       ],
       "features": {
         "service": true,
         "sepolicy": true,
-        "webroot": true,
-        "apks": true
+        "webroot": true
       },
       "track": {
         "type": "ONLINE_JSON",
@@ -1318,6 +1316,14 @@
           "zipUrl": "https://misak10.github.io/mmrl-repo/modules/fingerprintpay/6.0.2-ci_63.zip",
           "changelog": "https://misak10.github.io/mmrl-repo/modules/fingerprintpay/6.0.2-ci_63.md",
           "size": 4597808
+        },
+        {
+          "timestamp": 1796228320.0,
+          "version": "v7.1.1",
+          "versionCode": 148,
+          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/fingerprintpay/v7.1.1_148.zip",
+          "changelog": "https://misak10.github.io/mmrl-repo/modules/fingerprintpay/v7.1.1_148.md",
+          "size": 2345964
         }
       ]
     },
