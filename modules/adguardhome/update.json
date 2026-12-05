@@ -3,14 +3,6 @@
   "timestamp": 1747273785.0,
   "versions": [
     {
-      "timestamp": 1783680437.0,
-      "version": "20260710",
-      "versionCode": 51,
-      "zipUrl": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20260710_51.zip",
-      "changelog": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20260710_51.md",
-      "size": 10889947
-    },
-    {
       "timestamp": 1785236868.0,
       "version": "20260728",
       "versionCode": 52,
@@ -49,6 +41,14 @@
       "zipUrl": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261201_56.zip",
       "changelog": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261201_56.md",
       "size": 10741795
+    },
+    {
+      "timestamp": 1796480817.0,
+      "version": "20261205",
+      "versionCode": 57,
+      "zipUrl": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261205_57.zip",
+      "changelog": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261205_57.md",
+      "size": 11867451
     }
   ]
 }
