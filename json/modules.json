@@ -9,7 +9,7 @@
   "description": "\u2728 Misaki - Repo \u2728",
   "metadata": {
     "version": 1,
-    "timestamp": 1796623247.143635
+    "timestamp": 1796670095.221374
   },
   "modules": [
     {
@@ -2266,8 +2266,8 @@
     {
       "id": "surfing",
       "name": "Surfing",
-      "version": "v7.9.0 (release-4509b99)",
-      "versionCode": 1654,
+      "version": "v7.10.0 (release-a0ee0a9)",
+      "versionCode": 1656,
       "author": "GitMetaio",
       "description": "This project is a Magisk \u3001 Kernelsu and APatch module for Clash/mihomo. It supports REDIRECT (TCP only), TPROXY (TCP + UDP) transparent proxy, TUN (TCP + UDP), and a mixed mode proxy with REDIRECT (TCP) + TUN (UDP).\u5b9e\u73b0\u5b89\u5353\u8f6f\u8def\u7531",
       "support": "https://github.com/MoGuangYu/Surfing/issues",
@@ -2275,8 +2275,8 @@
       "readme": "https://raw.githubusercontent.com/MoGuangYu/Surfing/main/README.md",
       "verified": true,
       "added": 0,
-      "timestamp": 1794698152.0,
-      "size": 50403865,
+      "timestamp": 1796662832.0,
+      "size": 50824611,
       "permissions": [
         "kernelsu.permission.WEBUI"
       ],
@@ -2291,14 +2291,6 @@
         "build_metadata": "https://misak10.github.io/mmrl-repo/modules/surfing/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1779207037.0,
-          "version": "v7.8.0 (release-eac1a32)",
-          "versionCode": 1646,
-          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/surfing/v7.8.0_release-eac1a32_1646.zip",
-          "changelog": "https://misak10.github.io/mmrl-repo/modules/surfing/v7.8.0_release-eac1a32_1646.md",
-          "size": 35102577
-        },
         {
           "timestamp": 1782915490.0,
           "version": "v7.8.1 (release-9d169b3)",
@@ -2338,6 +2330,14 @@
           "zipUrl": "https://misak10.github.io/mmrl-repo/modules/surfing/v7.9.0_release-4509b99_1654.zip",
           "changelog": "https://misak10.github.io/mmrl-repo/modules/surfing/v7.9.0_release-4509b99_1654.md",
           "size": 50403865
+        },
+        {
+          "timestamp": 1796662832.0,
+          "version": "v7.10.0 (release-a0ee0a9)",
+          "versionCode": 1656,
+          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/surfing/v7.10.0_release-a0ee0a9_1656.zip",
+          "changelog": "https://misak10.github.io/mmrl-repo/modules/surfing/v7.10.0_release-a0ee0a9_1656.md",
+          "size": 50824611
         }
       ]
     },
