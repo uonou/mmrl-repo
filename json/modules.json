@@ -9,7 +9,7 @@
   "description": "\u2728 Misaki - Repo \u2728",
   "metadata": {
     "version": 1,
-    "timestamp": 1796670095.221374
+    "timestamp": 1796722921.238418
   },
   "modules": [
     {
@@ -1071,8 +1071,8 @@
     {
       "id": "cubic-adblock",
       "name": "Cubic-AdBlock",
-      "version": "v3.29",
-      "versionCode": 3029,
+      "version": "v3.30",
+      "versionCode": 3030,
       "author": "Vaz15k",
       "description": "A simple AdBlock based on the hosts file.",
       "support": "https://github.com/Vaz15k/Cubic-AdBlock/issues",
@@ -1084,8 +1084,8 @@
       ],
       "verified": false,
       "added": 0,
-      "timestamp": 1796133886.687481,
-      "size": 3755994,
+      "timestamp": 1796722919.939419,
+      "size": 3756148,
       "track": {
         "type": "ONLINE_JSON",
         "added": null,
@@ -1094,14 +1094,6 @@
         "build_metadata": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1793052901.856793,
-          "version": "v3.24",
-          "versionCode": 3024,
-          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.24_3024.zip",
-          "changelog": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.24_3024.md",
-          "size": 3704101
-        },
         {
           "timestamp": 1793665642.608222,
           "version": "v3.25",
@@ -1141,6 +1133,14 @@
           "zipUrl": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.29_3029.zip",
           "changelog": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.29_3029.md",
           "size": 3755994
+        },
+        {
+          "timestamp": 1796722919.939419,
+          "version": "v3.30",
+          "versionCode": 3030,
+          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.30_3030.zip",
+          "changelog": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.30_3030.md",
+          "size": 3756148
         }
       ]
     },
