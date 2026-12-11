@@ -3,14 +3,6 @@
   "timestamp": 1744322299.0,
   "versions": [
     {
-      "timestamp": 1792730233.0,
-      "version": "7.6.0",
-      "versionCode": 760,
-      "zipUrl": "https://misak10.github.io/mmrl-repo/modules/copg/7.6.0_760.zip",
-      "changelog": "https://misak10.github.io/mmrl-repo/modules/copg/7.6.0_760.md",
-      "size": 9004431
-    },
-    {
       "timestamp": 1792905111.0,
       "version": "7.6.1",
       "versionCode": 761,
@@ -49,6 +41,14 @@
       "zipUrl": "https://misak10.github.io/mmrl-repo/modules/copg/7.8.2_782.zip",
       "changelog": "https://misak10.github.io/mmrl-repo/modules/copg/7.8.2_782.md",
       "size": 11548251
+    },
+    {
+      "timestamp": 1796981987.0,
+      "version": "7.8.3",
+      "versionCode": 783,
+      "zipUrl": "https://misak10.github.io/mmrl-repo/modules/copg/7.8.3_783.zip",
+      "changelog": "https://misak10.github.io/mmrl-repo/modules/copg/7.8.3_783.md",
+      "size": 12276455
     }
   ]
 }
