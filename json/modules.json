@@ -9,7 +9,7 @@
   "description": "\u2728 Misaki - Repo \u2728",
   "metadata": {
     "version": 1,
-    "timestamp": 1796995946.201505
+    "timestamp": 1797066480.331202
   },
   "modules": [
     {
@@ -1191,8 +1191,8 @@
     {
       "id": "fas-rs",
       "name": "fas-rs",
-      "version": "v4.9.1",
-      "versionCode": 409001,
+      "version": "v4.9.2",
+      "versionCode": 409002,
       "author": "shadow3",
       "description": "Frame aware scheduling for android. Requires kernel ebpf support.",
       "support": "https://github.com/shadow3aaa/fas-rs/issues",
@@ -1200,7 +1200,8 @@
       "readme": "https://raw.githubusercontent.com/shadow3aaa/fas-rs/main/README.md",
       "verified": true,
       "added": 0,
-      "size": 1968964,
+      "timestamp": 1797065156.0,
+      "size": 1955704,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.RESETPROP",
@@ -1219,14 +1220,6 @@
         "build_metadata": "https://misak10.github.io/mmrl-repo/modules/fas-rs/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1737878739.0,
-          "version": "v4.5.0",
-          "versionCode": 450,
-          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/fas-rs/v4.5.0_450.zip",
-          "changelog": "https://misak10.github.io/mmrl-repo/modules/fas-rs/v4.5.0_450.md",
-          "size": 1295180
-        },
         {
           "timestamp": 1739802786.0,
           "version": "v4.6.0",
@@ -1266,6 +1259,14 @@
           "zipUrl": "https://misak10.github.io/mmrl-repo/modules/fas-rs/v4.9.0_409001.zip",
           "changelog": "https://misak10.github.io/mmrl-repo/modules/fas-rs/v4.9.0_409001.md",
           "size": 1968964
+        },
+        {
+          "timestamp": 1797065156.0,
+          "version": "v4.9.1",
+          "versionCode": 409002,
+          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/fas-rs/v4.9.1_409002.zip",
+          "changelog": "https://misak10.github.io/mmrl-repo/modules/fas-rs/v4.9.1_409002.md",
+          "size": 1955704
         }
       ]
     },
