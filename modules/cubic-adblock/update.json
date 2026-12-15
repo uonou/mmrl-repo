@@ -3,14 +3,6 @@
   "timestamp": 1748760760.480348,
   "versions": [
     {
-      "timestamp": 1793665642.608222,
-      "version": "v3.25",
-      "versionCode": 3025,
-      "zipUrl": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.25_3025.zip",
-      "changelog": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.25_3025.md",
-      "size": 3737632
-    },
-    {
       "timestamp": 1794272898.263885,
       "version": "v3.26",
       "versionCode": 3026,
@@ -49,6 +41,14 @@
       "zipUrl": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.30_3030.zip",
       "changelog": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.30_3030.md",
       "size": 3756148
+    },
+    {
+      "timestamp": 1797342056.215217,
+      "version": "v3.31",
+      "versionCode": 3031,
+      "zipUrl": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.31_3031.zip",
+      "changelog": "https://misak10.github.io/mmrl-repo/modules/cubic-adblock/v3.31_3031.md",
+      "size": 3811633
     }
   ]
 }
