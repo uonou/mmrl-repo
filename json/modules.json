@@ -9,7 +9,7 @@
   "description": "\u2728 Misaki - Repo \u2728",
   "metadata": {
     "version": 1,
-    "timestamp": 1797543925.745529
+    "timestamp": 1797565842.415135
   },
   "modules": [
     {
@@ -628,8 +628,8 @@
     {
       "id": "adguardhome",
       "name": "AdGuardHome for Root",
-      "version": "20261212",
-      "versionCode": 58,
+      "version": "20261218",
+      "versionCode": 59,
       "author": "twoone3",
       "description": "none",
       "support": "https://github.com/twoone-3/AdGuardHomeForMagisk/issues",
@@ -637,8 +637,8 @@
       "readme": "https://raw.githubusercontent.com/twoone-3/AdGuardHomeForMagisk/main/README.md",
       "verified": true,
       "added": 0,
-      "timestamp": 1797087849.0,
-      "size": 11978732,
+      "timestamp": 1797558360.0,
+      "size": 11840945,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.ACTION",
@@ -657,14 +657,6 @@
         "build_metadata": "https://misak10.github.io/mmrl-repo/modules/adguardhome/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1787621981.0,
-          "version": "20260825",
-          "versionCode": 53,
-          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20260825_53.zip",
-          "changelog": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20260825_53.md",
-          "size": 11375804
-        },
         {
           "timestamp": 1792120431.0,
           "version": "20261016",
@@ -704,6 +696,14 @@
           "zipUrl": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261212_58.zip",
           "changelog": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261212_58.md",
           "size": 11978732
+        },
+        {
+          "timestamp": 1797558360.0,
+          "version": "20261218",
+          "versionCode": 59,
+          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261218_59.zip",
+          "changelog": "https://misak10.github.io/mmrl-repo/modules/adguardhome/20261218_59.md",
+          "size": 11840945
         }
       ]
     },
