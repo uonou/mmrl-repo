@@ -9,7 +9,7 @@
   "description": "\u2728 Misaki - Repo \u2728",
   "metadata": {
     "version": 1,
-    "timestamp": 1798173093.055752
+    "timestamp": 1798203625.9676
   },
   "modules": [
     {
@@ -964,10 +964,10 @@
     {
       "id": "copg",
       "name": "\u2728 COPG SPOOF \u2728",
-      "version": "7.9.6",
-      "versionCode": 796,
+      "version": "7.9.7",
+      "versionCode": 797,
       "author": "AlirezaParsi",
-      "description": "Spoof your device for games/apps to unlock new features. Website: https://vendors.copg.my",
+      "description": "Advanced Android Customization & Spoofing. Website: https://vendors.copg.my",
       "support": "https://t.me/TheAOSP",
       "license": "Apache-2.0 license",
       "readme": "https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/README.md",
@@ -994,8 +994,8 @@
         "message": "Advanced Android customization & spoofing \u2014 device, app, and system-level control with ROM-level capabilities."
       },
       "added": 0,
-      "timestamp": 1798060646.0,
-      "size": 12389592,
+      "timestamp": 1798200506.0,
+      "size": 12133128,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -1018,14 +1018,6 @@
         "build_metadata": "https://misak10.github.io/mmrl-repo/modules/copg/track.json"
       },
       "versions": [
-        {
-          "timestamp": 1794125926.0,
-          "version": "7.7.1",
-          "versionCode": 771,
-          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/copg/7.7.1_771.zip",
-          "changelog": "https://misak10.github.io/mmrl-repo/modules/copg/7.7.1_771.md",
-          "size": 10550305
-        },
         {
           "timestamp": 1794235264.0,
           "version": "7.7.2",
@@ -1065,6 +1057,14 @@
           "zipUrl": "https://misak10.github.io/mmrl-repo/modules/copg/7.9.6_796.zip",
           "changelog": "https://misak10.github.io/mmrl-repo/modules/copg/7.9.6_796.md",
           "size": 12389592
+        },
+        {
+          "timestamp": 1798200506.0,
+          "version": "7.9.7",
+          "versionCode": 797,
+          "zipUrl": "https://misak10.github.io/mmrl-repo/modules/copg/7.9.7_797.zip",
+          "changelog": "https://misak10.github.io/mmrl-repo/modules/copg/7.9.7_797.md",
+          "size": 12133128
         }
       ]
     },
